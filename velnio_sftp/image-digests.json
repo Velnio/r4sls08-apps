@@ -1,29 +1,29 @@
 {
-  "installer_version": "0.1.6",
-  "integration_version": "0.1.4",
+  "installer_version": "0.1.7",
+  "integration_version": "0.1.5",
   "image": "ghcr.io/velnio/velnio-sftp-app",
   "visibility": "private",
-  "source_revision": "1ee4f8cdd68442d56e9716ba8ad0126913a26875",
-  "source_tag": "sftp-app-v0.1.6",
-  "index_digest": "sha256:c6427db1c2231f84b11b3409dc7e79f40d882c34aa46be9eb2960a2ef9c3017e",
+  "source_revision": "f4b276e7ae3b9ea6317bd9713de11eb4f76c6127",
+  "source_tag": "sftp-app-v0.1.7",
+  "index_digest": "sha256:2e67732ce38a4d533c8b2b4115f12993a41cc3a74e3cb3f7f220b4fba0915509",
   "platforms": {
-    "amd64": "sha256:6b9fc5dd61fa00c1371ff42813e2e08ba7f74ed0c3bb5d5e7df1cc64c95afcf0",
-    "arm64": "sha256:cf1cde44c43806dd86995631c1f0fbc8289bd83c21f6694ef4f5daea41237191"
+    "amd64": "sha256:b07e0a2d63a56c01037545be992505f2e4157e140318c632e05727acfe5583ab",
+    "arm64": "sha256:9ad38f5b21afd6cb617e0f4311e49536230851cf7ec9d0878fe4483dbb617078"
   },
   "configs": {
-    "amd64": "sha256:9aa3c0b089d715a8bb4239cbbd2587dc40b010d3b574dee7757423a56b2dc78b",
-    "arm64": "sha256:d4bf65d911d5cab6970f49589fb976f27b9de9a8612326fd9bc7fc24b733ea17"
+    "amd64": "sha256:1abf2fd3ddb28d0e0b22abf6086e85bb7f01b8b75fc3f994db00f2676589aae4",
+    "arm64": "sha256:e5f3d1240ea538504a51ec7efe6ff76b2954e18a80fb3bdd274c3ba95b67161d"
   },
   "integration": {
-    "source_commit": "446b1938a6f73391444a441f611bc0bc8a52adb4",
-    "archive_sha256": "36ad273daf035baf6dd7f0f439278d038e46f4d4995af2b4f58c7ed84e5af4a5",
+    "source_commit": "c819d85543689fbdae7acd568ff14ec630e8f062",
+    "archive_sha256": "f20914eaeafaa2556b0f55bbceda14f3b775b3548dc08f08589aac52d190c21c",
     "payload_file_count": 22
   },
   "qualification": {
     "method": "immutable-release-workflow",
     "execution": "github-actions",
-    "evidence_sha256": "27f47542e4ca9e2c82e78cc80de071a36a0182db4f47b2e08075ec4d6a267a09",
-    "build_smoke_workflow_run_id": "45399113633",
+    "evidence_sha256": "8694b46ca1b33a7774f38ec1067f838d5805f953806e40ab2056085fd0b427fc",
+    "build_smoke_workflow_run_id": "47574136828",
     "original_release_workflow_conclusion": "success",
     "original_release_artifact_uploaded": true,
     "smoke_network": "none",
