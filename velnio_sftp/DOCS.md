@@ -7,29 +7,28 @@ transfer backups itself and does not need to keep running.
 
 ## Availability
 
-App **0.1.6** bundles integration **0.1.4**. The private image is
-`ghcr.io/velnio/velnio-sftp-app:0.1.6` and its immutable multiarch digest is
-`sha256:c6427db1c2231f84b11b3409dc7e79f40d882c34aa46be9eb2960a2ef9c3017e`.
-The release source is `1ee4f8cdd68442d56e9716ba8ad0126913a26875`, tagged
-`sftp-app-v0.1.6`. [image-digests.json](image-digests.json) records the
+App **0.1.7** bundles integration **0.1.5**. The private image is
+`ghcr.io/velnio/velnio-sftp-app:0.1.7` and its immutable multiarch digest is
+`sha256:2e67732ce38a4d533c8b2b4115f12993a41cc3a74e3cb3f7f220b4fba0915509`.
+The release source is `f4b276e7ae3b9ea6317bd9713de11eb4f76c6127`, tagged
+`sftp-app-v0.1.7`. [image-digests.json](image-digests.json) records the
 qualified platform manifests, config digests and release evidence.
 
 Both linux/amd64 and linux/arm64 images passed network-isolated installation
 and update smoke checks in
-[release run 45399113633](https://github.com/Velnio/velnio-backup/actions/runs/45399113633).
+[release run 47574136828](https://github.com/Velnio/velnio-backup/actions/runs/47574136828).
 The successful workflow checked the existing private package, published the
 smoke-tested images, and verified the resulting index and its platform configs.
 
 The integration profile pins source
-`446b1938a6f73391444a441f611bc0bc8a52adb4` and ZIP SHA-256
-`36ad273daf035baf6dd7f0f439278d038e46f4d4995af2b4f58c7ed84e5af4a5`.
+`c819d85543689fbdae7acd568ff14ec630e8f062` and ZIP SHA-256
+`f20914eaeafaa2556b0f55bbceda14f3b775b3548dc08f08589aac52d190c21c`.
 Its closed payload contains fourteen integration, JSON and translation files
 and eight PNG brand assets. The payload itself remains private.
 
-The integration supports native backup creation through Supervisor
-`2026.10.5` and `2026.11.0`. HA Repairs reports a detected unsupported
-Supervisor version before backups run. Core checks at startup and every four
-minutes and clears the issue once it detects a supported version.
+Stable Supervisor releases can create backups when the native job passes
+the identity and preparation checks. Home Assistant Repairs reports
+detected pre-release Supervisor versions.
 
 This payload allows an already-bound integration to load when its receiver is
 temporarily unavailable, after validating its local protected key and trust
@@ -46,8 +45,8 @@ Installation requires Supervisor's registry account to have
 read/pull access to the private image. No GitHub token is needed in app options
 or in the running app. Never put credentials in this repository or in logs.
 
-The integration and app have separate versions. App 0.1.6 bundles integration
-0.1.4. The delivery profile accepts Core **2026.9.3** and **2026.10.1**.
+The integration and app have separate versions. App 0.1.7 bundles integration
+0.1.5. The delivery profile accepts Core **2026.9.3** and **2026.10.1**.
 The earlier native integration pilot was
 verified on Core 2026.9.3. Integration compatibility with Core 2026.10.1 does not
 qualify a NAS worker to process that version's backup archives.

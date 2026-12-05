@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.7 — 2026-12-05
+
+- Bundle integration 0.1.5. Compatible stable Supervisor releases can create
+  backups when the native job passes the runtime checks.
+- Pin the privately published images and release evidence in `image-digests.json`.
+
 ## 0.1.6 — 2026-11-24
 
 - Bundle integration 0.1.4 with native backup support for Supervisor
