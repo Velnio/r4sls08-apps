@@ -7,16 +7,16 @@ transfer backups itself and does not need to keep running.
 
 ## Availability
 
-App **0.1.9** bundles integration **0.1.6**. The private image is
-`ghcr.io/velnio/velnio-sftp-app:0.1.9` and its immutable multiarch digest is
-`sha256:5d8e8aad531b045353a8ec61c0d84d5cb3bf1cb0ebdacd4506b227752795f294`.
-The release source is `37dc6bb9f8b9bfe4261d71fe78cd9fd2fb821a8c`, tagged
-`sftp-app-v0.1.9`. [image-digests.json](image-digests.json) records the
+App **0.1.10** bundles integration **0.1.6**. The private image is
+`ghcr.io/velnio/velnio-sftp-app:0.1.10` and its immutable multiarch digest is
+`sha256:11c742dee5f179cf6864bb23aff3e618e394c2da12b01d38436dc8ab3e5f75e0`.
+The release source is `e5e9c65f9d312f2905f64e6b1760263d30c4d765`, tagged
+`sftp-app-v0.1.10`. [image-digests.json](image-digests.json) records the
 qualified platform manifests, config digests and release evidence.
 
 Both linux/amd64 and linux/arm64 images passed network-isolated installation
 and update smoke checks in
-[release run 49802199593](https://github.com/Velnio/velnio-backup/actions/runs/49802199593).
+[release run 49818166793](https://github.com/Velnio/velnio-backup/actions/runs/49818166793).
 The successful workflow checked the existing private package, published the
 smoke-tested images, and verified the resulting index and its platform configs.
 
@@ -45,10 +45,10 @@ Installation requires Supervisor's registry account to have
 read/pull access to the private image. No GitHub token is needed in app options
 or in the running app. Never put credentials in this repository or in logs.
 
-App 0.1.9 accepts Core **2026.9.3**, **2026.10.1** and stable **2026.12.x**
+App 0.1.10 accepts Core **2026.9.3**, **2026.10.1** and stable **2026.12.x**
 patches for preview, installation and updates. Pre-release builds are excluded.
 Core must remain on the same patch throughout an operation. The bundled
-integration 0.1.6 is unchanged from app 0.1.8. A managed installation with
+integration 0.1.6 is unchanged from app 0.1.9. A managed installation with
 identical files needs no Core restart.
 
 Installer compatibility does not qualify NAS archive processing or recovery
@@ -77,10 +77,15 @@ health_timeout: 120
 - `health_timeout`: seconds to wait for the post-restart Core/integration health
   result; accepted range is 10–300, default 120.
 
+A preview reports `restart_required: false` when the installed files match
+the bundle. A managed copy is already current. An identical manual copy
+still needs approval for adoption, which leaves Core running.
+
 For an approved install/update, select the operation, set `restart_core: true`,
-save and manually start the app. It verifies the bundled manifest/checksums,
-Core build and installed component before atomically replacing only
-`/config/custom_components/velnio_sftp`, then requests one Core restart.
+save and manually start the app. The app checks the bundle, Core version and
+installed files again. For a new installation or a change in file content,
+it atomically promotes the bundle to `/config/custom_components/velnio_sftp`
+and requests one Core restart.
 A restart briefly interrupts Core automations and API availability. Choose a
 suitable maintenance window. After reading the result, restore
 `restart_core: false` and `operation: status` before another manual start.
