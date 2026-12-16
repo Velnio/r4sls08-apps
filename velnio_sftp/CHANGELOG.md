@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.8 — 2026-12-16
+
+- Bundle integration 0.1.6 for stable Home Assistant Core 2026.12.x patches.
+  Existing and new destinations use the same compatibility check.
+- Keep the installer Core profile, permissions and manual startup unchanged.
+- Record the tested private images and release evidence in `image-digests.json`.
+
 ## 0.1.7 — 2026-12-05
 
 - Bundle integration 0.1.5. Compatible stable Supervisor releases can create
