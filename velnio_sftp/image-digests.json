@@ -1,18 +1,18 @@
 {
-  "installer_version": "0.1.8",
+  "installer_version": "0.1.9",
   "integration_version": "0.1.6",
   "image": "ghcr.io/velnio/velnio-sftp-app",
   "visibility": "private",
-  "source_revision": "6ab5b35b46f250fd572787f57aac64472ad90f33",
-  "source_tag": "sftp-app-v0.1.8",
-  "index_digest": "sha256:4fed75ab29c46d5f730a5f1c960059501bfdfe7116207317285865fa7d547a5a",
+  "source_revision": "37dc6bb9f8b9bfe4261d71fe78cd9fd2fb821a8c",
+  "source_tag": "sftp-app-v0.1.9",
+  "index_digest": "sha256:5d8e8aad531b045353a8ec61c0d84d5cb3bf1cb0ebdacd4506b227752795f294",
   "platforms": {
-    "amd64": "sha256:705832b22523b6475334ee591be739100acc9086c44a78c591be8a5f6b240585",
-    "arm64": "sha256:a26cc3bc9d08f20afbf0ae7b2d937d74fdd50ae13e74358bd0e26d01d0f02ae2"
+    "amd64": "sha256:c597f5d8f97b71cf4c1952cc3b083f89e9125020f2882597537f2ebfe5d588cf",
+    "arm64": "sha256:17b5e0fdc58aa6bc9f0672b34435c1f402fcee0ed0a9c686bf4e56504fe0d41f"
   },
   "configs": {
-    "amd64": "sha256:f1403d9cc1e3eb52336a4729bcc7b8e6a8c5e1478ddb615a44f266510a8aa995",
-    "arm64": "sha256:0901e1fe394fc29792409674edad9cea5d3b44cc1312334ecdc4eccdba1313ca"
+    "amd64": "sha256:7b8b22bafce9fa87c189b5a5429ab343c51eb7f8ddb9084b33035f117f65d0b8",
+    "arm64": "sha256:78fbfc89b087b8f3dfa3b8d20d5d40b2210dff24f7d49274ccebf53e02a86d21"
   },
   "integration": {
     "source_commit": "d7a501f7ef67050239c0fa1443fc1722e2afedb6",
@@ -22,8 +22,8 @@
   "qualification": {
     "method": "immutable-release-workflow",
     "execution": "github-actions",
-    "evidence_sha256": "136c3ea8bcfbc66184d5bddba171e9f4aad74a16da19cdf9d2f22450aa2d7f2d",
-    "build_smoke_workflow_run_id": "49792749675",
+    "evidence_sha256": "f8b64364937107371554e6330dffb9fd9d584dd2488abf40b825d5b30af8c8d2",
+    "build_smoke_workflow_run_id": "49802199593",
     "original_release_workflow_conclusion": "success",
     "original_release_artifact_uploaded": true,
     "smoke_network": "none",

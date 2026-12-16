@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.9 — 2026-12-16
+
+- Support stable Core 2026.12.x patches in the installer while retaining
+  2026.9.3 and 2026.10.1. Require one exact Core version across each update.
+- Keep the same integration 0.1.6 payload and manual startup settings.
+- Record the qualified AMD64 and ARM64 images in `image-digests.json`.
+
 ## 0.1.8 — 2026-12-16
 
 - Bundle integration 0.1.6 for stable Home Assistant Core 2026.12.x patches.
