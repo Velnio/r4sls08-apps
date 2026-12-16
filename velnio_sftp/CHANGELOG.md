@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.11 — 2026-12-16
+
+- Bundle integration 0.1.7 for the first backup after a restart on Core
+  2026.12.x and signed creation times for verified encrypted backup streams.
+- Restart Core once after updating from integration 0.1.6.
+
 ## 0.1.10 — 2026-12-16
 
 - Preview reports no Core restart for matching managed or manual installations.
