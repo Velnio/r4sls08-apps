@@ -7,16 +7,16 @@ transfer backups itself and does not need to keep running.
 
 ## Availability
 
-App **0.1.8** bundles integration **0.1.6**. The private image is
-`ghcr.io/velnio/velnio-sftp-app:0.1.8` and its immutable multiarch digest is
-`sha256:4fed75ab29c46d5f730a5f1c960059501bfdfe7116207317285865fa7d547a5a`.
-The release source is `6ab5b35b46f250fd572787f57aac64472ad90f33`, tagged
-`sftp-app-v0.1.8`. [image-digests.json](image-digests.json) records the
+App **0.1.9** bundles integration **0.1.6**. The private image is
+`ghcr.io/velnio/velnio-sftp-app:0.1.9` and its immutable multiarch digest is
+`sha256:5d8e8aad531b045353a8ec61c0d84d5cb3bf1cb0ebdacd4506b227752795f294`.
+The release source is `37dc6bb9f8b9bfe4261d71fe78cd9fd2fb821a8c`, tagged
+`sftp-app-v0.1.9`. [image-digests.json](image-digests.json) records the
 qualified platform manifests, config digests and release evidence.
 
 Both linux/amd64 and linux/arm64 images passed network-isolated installation
 and update smoke checks in
-[release run 49792749675](https://github.com/Velnio/velnio-backup/actions/runs/49792749675).
+[release run 49802199593](https://github.com/Velnio/velnio-backup/actions/runs/49802199593).
 The successful workflow checked the existing private package, published the
 smoke-tested images, and verified the resulting index and its platform configs.
 
@@ -45,13 +45,14 @@ Installation requires Supervisor's registry account to have
 read/pull access to the private image. No GitHub token is needed in app options
 or in the running app. Never put credentials in this repository or in logs.
 
-The integration and app have separate versions. App 0.1.8 bundles integration
-0.1.6. The delivery profile accepts Core **2026.9.3** and **2026.10.1**.
-The integration supports stable Core 2026.12.x for new and existing SFTP
-destinations. The installer checks Core separately and retains the two versions
-listed above. The earlier native integration pilot was
-verified on Core 2026.9.3. Integration compatibility with Core 2026.10.1 does not
-qualify a NAS worker to process that version's backup archives.
+App 0.1.9 accepts Core **2026.9.3**, **2026.10.1** and stable **2026.12.x**
+patches for preview, installation and updates. Pre-release builds are excluded.
+Core must remain on the same patch throughout an operation. The bundled
+integration 0.1.6 is unchanged from app 0.1.8. A managed installation with
+identical files needs no Core restart.
+
+Installer compatibility does not qualify NAS archive processing or recovery
+for a particular Core version.
 
 ## Controls
 

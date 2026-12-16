@@ -9,7 +9,7 @@ class SftpCatalogTests(unittest.TestCase):
     def test_qualified_release_matches_supervisor_catalog(self):
         config = json.loads((ROOT / "velnio_sftp/config.json").read_text())
         pins = json.loads((ROOT / "velnio_sftp/image-digests.json").read_text())
-        self.assertEqual(config["version"], "0.1.8")
+        self.assertEqual(config["version"], "0.1.9")
         self.assertEqual(config["version"], pins["installer_version"])
         self.assertEqual(pins["integration_version"], "0.1.6")
         self.assertEqual(pins["source_tag"], "sftp-app-v" + config["version"])
@@ -18,7 +18,7 @@ class SftpCatalogTests(unittest.TestCase):
         self.assertEqual(set(config["arch"]), {"amd64", "aarch64"})
         self.assertEqual(set(pins["platforms"]), {"amd64", "arm64"})
         self.assertEqual(set(pins["configs"]), set(pins["platforms"]))
-        self.assertEqual(pins["index_digest"], "sha256:4fed75ab29c46d5f730a5f1c960059501bfdfe7116207317285865fa7d547a5a")
+        self.assertEqual(pins["index_digest"], "sha256:5d8e8aad531b045353a8ec61c0d84d5cb3bf1cb0ebdacd4506b227752795f294")
         for digest in [pins["index_digest"], *pins["platforms"].values(), *pins["configs"].values()]:
             self.assertRegex(digest, r"^sha256:[0-9a-f]{64}$")
         self.assertEqual(pins["qualification"]["original_release_workflow_conclusion"], "success")
