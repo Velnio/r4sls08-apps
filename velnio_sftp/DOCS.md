@@ -7,22 +7,22 @@ transfer backups itself and does not need to keep running.
 
 ## Availability
 
-App **0.1.7** bundles integration **0.1.5**. The private image is
-`ghcr.io/velnio/velnio-sftp-app:0.1.7` and its immutable multiarch digest is
-`sha256:2e67732ce38a4d533c8b2b4115f12993a41cc3a74e3cb3f7f220b4fba0915509`.
-The release source is `f4b276e7ae3b9ea6317bd9713de11eb4f76c6127`, tagged
-`sftp-app-v0.1.7`. [image-digests.json](image-digests.json) records the
+App **0.1.8** bundles integration **0.1.6**. The private image is
+`ghcr.io/velnio/velnio-sftp-app:0.1.8` and its immutable multiarch digest is
+`sha256:4fed75ab29c46d5f730a5f1c960059501bfdfe7116207317285865fa7d547a5a`.
+The release source is `6ab5b35b46f250fd572787f57aac64472ad90f33`, tagged
+`sftp-app-v0.1.8`. [image-digests.json](image-digests.json) records the
 qualified platform manifests, config digests and release evidence.
 
 Both linux/amd64 and linux/arm64 images passed network-isolated installation
 and update smoke checks in
-[release run 47574136828](https://github.com/Velnio/velnio-backup/actions/runs/47574136828).
+[release run 49792749675](https://github.com/Velnio/velnio-backup/actions/runs/49792749675).
 The successful workflow checked the existing private package, published the
 smoke-tested images, and verified the resulting index and its platform configs.
 
 The integration profile pins source
-`c819d85543689fbdae7acd568ff14ec630e8f062` and ZIP SHA-256
-`f20914eaeafaa2556b0f55bbceda14f3b775b3548dc08f08589aac52d190c21c`.
+`d7a501f7ef67050239c0fa1443fc1722e2afedb6` and ZIP SHA-256
+`abca0c01c8ea974d1900b44df78af549cef93b569d2e4777f724c9f27bfb1115`.
 Its closed payload contains fourteen integration, JSON and translation files
 and eight PNG brand assets. The payload itself remains private.
 
@@ -45,9 +45,11 @@ Installation requires Supervisor's registry account to have
 read/pull access to the private image. No GitHub token is needed in app options
 or in the running app. Never put credentials in this repository or in logs.
 
-The integration and app have separate versions. App 0.1.7 bundles integration
-0.1.5. The delivery profile accepts Core **2026.9.3** and **2026.10.1**.
-The earlier native integration pilot was
+The integration and app have separate versions. App 0.1.8 bundles integration
+0.1.6. The delivery profile accepts Core **2026.9.3** and **2026.10.1**.
+The integration supports stable Core 2026.12.x for new and existing SFTP
+destinations. The installer checks Core separately and retains the two versions
+listed above. The earlier native integration pilot was
 verified on Core 2026.9.3. Integration compatibility with Core 2026.10.1 does not
 qualify a NAS worker to process that version's backup archives.
 
