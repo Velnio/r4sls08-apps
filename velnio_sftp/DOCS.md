@@ -7,22 +7,22 @@ transfer backups itself and does not need to keep running.
 
 ## Availability
 
-App **0.1.11** bundles integration **0.1.7**. The private image is
-`ghcr.io/velnio/velnio-sftp-app:0.1.11` and its immutable multiarch digest is
-`sha256:c32aa45ac4599a1490e7f8b7b5cf74de72e4b385284ce860788ce1928b0b8405`.
-The release source is `bca6fbecf4ce9a6596aba03741daccdc2fb8da6d`, tagged
-`sftp-app-v0.1.11`. [image-digests.json](image-digests.json) records the
+App **0.1.12** bundles integration **0.1.8**. The private image is
+`ghcr.io/velnio/velnio-sftp-app:0.1.12` and its immutable multiarch digest is
+`sha256:bc5d8e89d6945d137fe8f84dc9de3794b097229b863df129a2bf3feecf6d9e2b`.
+The release source is `0f7789c671d80aec18ade74c0cbc1783a4e17445`, tagged
+`sftp-app-v0.1.12`. [image-digests.json](image-digests.json) records the
 qualified platform manifests, config digests and release evidence.
 
 Both linux/amd64 and linux/arm64 images passed network-isolated installation
 and update smoke checks in
-[release run 49885754956](https://github.com/Velnio/velnio-backup/actions/runs/49885754956).
+[release run 49934657109](https://github.com/Velnio/velnio-backup/actions/runs/49934657109).
 The successful workflow checked the existing private package, published the
 smoke-tested images, and verified the resulting index and its platform configs.
 
 The integration profile pins source
-`1a84b8675ac0873aacd26a986b63b7b3ad23763a` and ZIP SHA-256
-`ad1a1e801d187e9a9718edc48ba9c51c24d4f14095d2a021a62f5bc1d46941d6`.
+`8ec513ef99bb4328308fcd5da961887bdea07b03` and ZIP SHA-256
+`6514e0efd84f3ed905b757fbd1374b14c14dfc0039ff4299bc4dd6faca4f43a7`.
 Its closed payload contains fourteen integration, JSON and translation files
 and eight PNG brand assets. The payload itself remains private.
 
@@ -45,14 +45,19 @@ Installation requires Supervisor's registry account to have
 read/pull access to the private image. No GitHub token is needed in app options
 or in the running app. Never put credentials in this repository or in logs.
 
-App 0.1.11 accepts Core **2026.9.3**, **2026.10.1** and stable **2026.12.x**
+App 0.1.12 accepts Core **2026.9.3**, **2026.10.1** and stable **2026.12.x**
 patches for preview, installation and updates. Pre-release builds are excluded.
 Core must remain on the same patch throughout an operation. The bundled
-integration 0.1.7 requires one Core restart when updating from 0.1.6. A managed
+integration 0.1.8 requires one Core restart when updating from 0.1.7. A managed
 installation with identical files needs no restart. On Core 2026.12.x, the
 first backup can run without opening Supervisor. The integration signs
 the creation time of new encrypted backups when it can verify the source
 stream.
+
+On Core 2026.12.x, eligible automatic backups use Supervisor FULL, including
+SSL and the sources of local apps in `apps/local`. This requires the Home
+Assistant database, all apps, media and share, with Velnio SFTP and protected
+local storage selected and protection enabled for every destination.
 
 Installer compatibility does not qualify NAS archive processing or recovery
 for a particular Core version.

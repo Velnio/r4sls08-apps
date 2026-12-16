@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.12 — 2026-12-17
+
+- Bundle Velnio SFTP 0.1.8 with protected Supervisor full backups for
+  eligible automatic jobs, including SSL and local app sources.
+- Record the verified private amd64 and arm64 image digests.
+
 ## 0.1.11 — 2026-12-16
 
 - Bundle integration 0.1.7 for the first backup after a restart on Core
