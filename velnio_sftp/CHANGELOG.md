@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.10 — 2026-12-16
+
+- Preview reports no Core restart for matching managed or manual installations.
+  Changed files still require a restart even at the same integration version.
+- Keep the integration 0.1.6 archive and record both tested image digests.
+
 ## 0.1.9 — 2026-12-16
 
 - Support stable Core 2026.12.x patches in the installer while retaining
