@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.3.8 — Supervisor 2026.12 collection
+
+- Restore Supervisor health and support metrics on stable Supervisor 2026.12.x
+  patches. Keep strict validation of the version and response fields.
+
 ## 0.3.7 — startup diagnostics (unpublished candidate)
 
 - Report fixed startup/service phase and reason codes without exception payloads,
